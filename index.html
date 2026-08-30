@@ -1,834 +1,1935 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<title> Hussien Ali AL RASIKHOON REAL Estate Developer |Hussien Ali AL RASIKHOON REAL Estate Developer </title>
+  <title>AL RASIKHOON | Real Estate Development UAE</title>
+  <meta name="description" content="AL RASIKHOON Real Estate Development - Premium residential, commercial and industrial investment opportunities across the UAE." />
+  <meta name="keywords" content="Al Rasikhoon, real estate UAE, Sharjah land, Ajman real estate, industrial land, commercial land, property investment" />
+  <meta name="author" content="AL RASIKHOON REAL ESTATE DEVELOPMENT" />
 
-<style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial,Helvetica,sans-serif;
-}
+  <meta property="og:title" content="AL RASIKHOON | Real Estate Development UAE" />
+  <meta property="og:description" content="Building Value. Creating Opportunities. Developing the Future." />
+  <meta property="og:type" content="website" />
 
-body{
-    background:#f7f7f7;
-    color:#1b1b1b;
-}
-
-header{
-    background:#111;
-    color:white;
-    padding:20px 7%;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    position:sticky;
-    top:0;
-    z-index:1000;
-}
-
-.logo{
-    font-size:22px;
-    font-weight:bold;
-    letter-spacing:1px;
-}
-
-.logo span{
-    color:#d4af37;
-}
-
-nav a{
-    color:white;
-    text-decoration:none;
-    margin-left:25px;
-    font-size:15px;
-}
-
-.hero{
-    min-height:680px;
-    display:flex;
-    align-items:center;
-    padding:100px 7%;
-    color:white;
-    background:
-    linear-gradient(rgba(0,0,0,.70),rgba(0,0,0,.70)),
-    url("https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2000&q=80");
-    background-size:cover;
-    background-position:center;
-}
-
-.hero-content{
-    max-width:850px;
-}
-
-.hero small{
-    color:#d4af37;
-    font-size:15px;
-    letter-spacing:3px;
-    font-weight:bold;
-}
-
-.hero h1{
-    font-size:65px;
-    line-height:1.05;
-    margin:20px 0;
-}
-
-.hero p{
-    font-size:20px;
-    color:#ddd;
-    max-width:700px;
-}
-
-.buttons{
-    margin-top:35px;
-}
-
-.btn{
-    display:inline-block;
-    padding:15px 28px;
-    margin-right:10px;
-    border-radius:5px;
-    text-decoration:none;
-    font-weight:bold;
-}
-
-.gold{
-    background:#d4af37;
-    color:#111;
-}
-
-.white{
-    border:1px solid white;
-    color:white;
-}
-
-section{
-    padding:80px 7%;
-}
-
-.section-title{
-    text-align:center;
-    margin-bottom:45px;
-}
-
-.section-title span{
-    color:#b28b20;
-    font-weight:bold;
-    letter-spacing:2px;
-}
-
-.section-title h2{
-    font-size:40px;
-    margin-top:10px;
-}
-
-.about{
-    background:white;
-    text-align:center;
-}
-
-.about p{
-    max-width:850px;
-    margin:auto;
-    color:#666;
-    font-size:18px;
-}
-
-.projects{
-    background:#f2f2f2;
-}
-
-.project-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-    gap:25px;
-}
-
-.card{
-    background:white;
-    padding:30px;
-    border-radius:10px;
-    box-shadow:0 8px 25px rgba(0,0,0,.07);
-}
-
-.card .location{
-    color:#b28b20;
-    font-size:13px;
-    font-weight:bold;
-    letter-spacing:1px;
-}
-
-.card h3{
-    font-size:25px;
-    margin:12px 0;
-}
-
-.card p{
-    color:#666;
-    line-height:1.7;
-}
-
-.card a{
-    display:inline-block;
-    margin-top:20px;
-    color:#b28b20;
-    text-decoration:none;
-    font-weight:bold;
-}
-
-.brokers{
-    background:#111;
-    color:white;
-}
-
-.broker-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-    gap:25px;
-}
-
-.broker-box{
-    border:1px solid #444;
-    padding:30px;
-    border-radius:10px;
-}
-
-.broker-box h3{
-    margin-bottom:12px;
-    color:#d4af37;
-}
-
-.broker-box p{
-    color:#ccc;
-}
-
-.broker-link-section{
-    background:#f4f0e4;
-    padding:30px;
-    border-radius:10px;
-    margin-top:30px;
-    text-align:center;
-}
-
-.broker-link-section h3{
-    color:#111;
-    margin-bottom:15px;
-    font-size:20px;
-}
-
-.broker-link-input{
-    display:flex;
-    gap:10px;
-    justify-content:center;
-    margin-top:15px;
-    flex-wrap:wrap;
-}
-
-.broker-link-input input{
-    padding:12px;
-    border:1px solid #ddd;
-    border-radius:5px;
-    flex:1;
-    min-width:200px;
-    max-width:400px;
-}
-
-.broker-link-input button{
-    padding:12px 25px;
-    background:#b28b20;
-    color:white;
-    border:none;
-    border-radius:5px;
-    font-weight:bold;
-    cursor:pointer;
-}
-
-.broker-link-input button:hover{
-    background:#9a7414;
-}
-
-.broker-url-display{
-    background:white;
-    padding:15px;
-    border-radius:5px;
-    margin-top:15px;
-    word-break:break-all;
-    font-size:13px;
-    display:none;
-}
-
-.broker-url-display.show{
-    display:block;
-}
-
-.contact{
-    background:white;
-}
-
-.contact-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:40px;
-}
-
-.contact-info{
-    background:#f4f0e4;
-    padding:35px;
-    border-radius:10px;
-}
-
-.contact-info h3{
-    font-size:30px;
-    margin-bottom:15px;
-}
-
-.contact-info p{
-    margin:12px 0;
-}
-
-.contact-info a{
-    color:#9a7414;
-    font-weight:bold;
-    text-decoration:none;
-}
-
-form{
-    display:flex;
-    flex-direction:column;
-    gap:14px;
-}
-
-input,select,textarea{
-    padding:15px;
-    border:1px solid #ddd;
-    border-radius:5px;
-    font-size:15px;
-}
-
-textarea{
-    height:130px;
-    resize:none;
-}
-
-button{
-    border:none;
-    cursor:pointer;
-    font-size:16px;
-}
-
-footer{
-    background:#080808;
-    color:#aaa;
-    text-align:center;
-    padding:35px;
-}
-
-footer strong{
-    color:white;
-}
-
-.whatsapp{
-    position:fixed;
-    right:20px;
-    bottom:20px;
-    background:#25D366;
-    color:white;
-    text-decoration:none;
-    padding:16px 23px;
-    border-radius:50px;
-    font-weight:bold;
-    box-shadow:0 5px 20px rgba(0,0,0,.3);
-    z-index:999;
-}
-
-@media(max-width:700px){
-
-    header{
-        padding:15px 5%;
+  <style>
+    :root {
+      --bg: #080808;
+      --bg-soft: #111111;
+      --card: #151515;
+      --gold: #c9a24d;
+      --gold-light: #e4c878;
+      --white: #ffffff;
+      --muted: #a7a7a7;
+      --border: rgba(201,162,77,.25);
+      --max: 1200px;
+      --radius: 18px;
     }
 
-    nav{
-        display:none;
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
     }
 
-    .hero{
-        padding:100px 5%;
-        min-height:600px;
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
     }
 
-    .hero h1{
-        font-size:43px;
+    a {
+      color: inherit;
+      text-decoration: none;
     }
 
-    .hero p{
-        font-size:17px;
+    img {
+      width: 100%;
+      display: block;
     }
 
-    section{
-        padding:60px 5%;
+    .container {
+      width: min(92%, var(--max));
+      margin: auto;
     }
 
-    .contact-grid{
-        grid-template-columns:1fr;
+    .gold {
+      color: var(--gold-light);
     }
 
-    .section-title h2{
-        font-size:32px;
+    .section {
+      padding: 90px 0;
     }
 
-    .broker-link-input{
-        flex-direction:column;
+    .section-title {
+      text-align: center;
+      margin-bottom: 45px;
     }
 
-    .broker-link-input input{
-        max-width:100%;
+    .section-title span {
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 13px;
     }
-}
-</style>
+
+    .section-title h2 {
+      font-size: clamp(32px, 5vw, 52px);
+      margin: 10px 0;
+    }
+
+    .section-title p {
+      max-width: 680px;
+      margin: auto;
+      color: var(--muted);
+    }
+
+    /* NAVBAR */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(5,5,5,.88);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .logo small {
+      display: block;
+      font-size: 8px;
+      letter-spacing: 4px;
+      color: var(--gold-light);
+      margin-top: -3px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #ddd;
+      font-size: 14px;
+      transition: .3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-light);
+    }
+
+    .nav-cta {
+      border: 1px solid var(--gold);
+      padding: 10px 16px;
+      border-radius: 30px;
+      color: var(--gold-light) !important;
+    }
+
+    .menu-btn {
+      display: none;
+      font-size: 28px;
+      cursor: pointer;
+      color: var(--gold-light);
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      background:
+        linear-gradient(90deg, rgba(0,0,0,.95), rgba(0,0,0,.55), rgba(0,0,0,.82)),
+        radial-gradient(circle at 75% 30%, rgba(201,162,77,.18), transparent 35%);
+      overflow: hidden;
+    }
+
+    .hero:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(135deg, transparent 50%, rgba(201,162,77,.06) 50%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      max-width: 850px;
+      padding-top: 70px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .eyebrow {
+      color: var(--gold-light);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(48px, 8vw, 92px);
+      line-height: .98;
+      letter-spacing: -3px;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 em {
+      color: var(--gold-light);
+      font-style: normal;
+    }
+
+    .hero p {
+      color: #ccc;
+      font-size: 18px;
+      max-width: 680px;
+      margin-bottom: 35px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 25px;
+      border-radius: 40px;
+      border: 1px solid var(--gold);
+      font-weight: 700;
+      cursor: pointer;
+      transition: .3s;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: #080808;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      color: var(--gold-light);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: var(--gold);
+      color: #000;
+    }
+
+    /* STATS */
+    .stats {
+      background: #0d0d0d;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .stat {
+      padding: 32px 20px;
+      text-align: center;
+      border-right: 1px solid var(--border);
+    }
+
+    .stat:last-child {
+      border-right: 0;
+    }
+
+    .stat h3 {
+      font-size: 34px;
+      color: var(--gold-light);
+    }
+
+    .stat p {
+      color: var(--muted);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* ABOUT */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about-text h2 {
+      font-size: clamp(34px, 5vw, 55px);
+      line-height: 1.05;
+      margin-bottom: 20px;
+    }
+
+    .about-text p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .about-card {
+      background: linear-gradient(145deg, #181818, #0d0d0d);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 40px;
+    }
+
+    .about-card h3 {
+      color: var(--gold-light);
+      margin-bottom: 20px;
+      font-size: 25px;
+    }
+
+    .about-card ul {
+      list-style: none;
+    }
+
+    .about-card li {
+      padding: 13px 0;
+      border-bottom: 1px solid #262626;
+      color: #ddd;
+    }
+
+    .about-card li:before {
+      content: "◆";
+      color: var(--gold);
+      margin-right: 10px;
+      font-size: 9px;
+    }
+
+    /* PROJECT FILTER */
+    .filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+
+    .filter-btn {
+      padding: 10px 20px;
+      border-radius: 30px;
+      border: 1px solid #333;
+      background: transparent;
+      color: #aaa;
+      cursor: pointer;
+      transition: .3s;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--gold);
+      color: #000;
+      border-color: var(--gold);
+    }
+
+    /* PROJECTS */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .project {
+      background: var(--card);
+      border: 1px solid #272727;
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: .35s;
+    }
+
+    .project:hover {
+      transform: translateY(-7px);
+      border-color: var(--gold);
+      box-shadow: 0 20px 50px rgba(0,0,0,.4);
+    }
+
+    .project-image {
+      height: 230px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        linear-gradient(135deg, #262626, #0e0e0e);
+      position: relative;
+    }
+
+    .project-image:after {
+      content: "AL RASIKHOON";
+      position: absolute;
+      font-size: 28px;
+      letter-spacing: 4px;
+      color: rgba(201,162,77,.12);
+      font-weight: 900;
+    }
+
+    .project-tag {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      z-index: 2;
+      background: var(--gold);
+      color: #000;
+      padding: 6px 11px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    .project-content {
+      padding: 27px;
+    }
+
+    .project-location {
+      color: var(--gold-light);
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .project h3 {
+      font-size: 27px;
+      margin: 7px 0 10px;
+    }
+
+    .project p {
+      color: var(--muted);
+      font-size: 14px;
+      min-height: 48px;
+    }
+
+    .project-details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .detail {
+      background: #101010;
+      padding: 12px;
+      border-radius: 10px;
+    }
+
+    .detail span {
+      display: block;
+      color: #777;
+      font-size: 10px;
+      text-transform: uppercase;
+    }
+
+    .detail strong {
+      color: #eee;
+      font-size: 13px;
+    }
+
+    .price {
+      font-size: 21px;
+      color: var(--gold-light);
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+
+    .project-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .project-actions .btn {
+      flex: 1;
+      padding: 11px;
+      font-size: 13px;
+    }
+
+    /* WHY */
+    .why {
+      background: #0d0d0d;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .why-card {
+      border: 1px solid #272727;
+      background: #111;
+      padding: 32px;
+      border-radius: var(--radius);
+    }
+
+    .why-icon {
+      color: var(--gold-light);
+      font-size: 28px;
+      margin-bottom: 18px;
+    }
+
+    .why-card h3 {
+      margin-bottom: 10px;
+    }
+
+    .why-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* BROKERS */
+    .broker-section {
+      background:
+        linear-gradient(120deg, #151515, #090909);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .broker-box {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .broker-box h2 {
+      font-size: clamp(34px, 5vw, 58px);
+      line-height: 1.05;
+      margin-bottom: 20px;
+    }
+
+    .broker-box p {
+      color: var(--muted);
+      margin-bottom: 25px;
+    }
+
+    .broker-card {
+      padding: 35px;
+      border: 1px solid var(--gold);
+      border-radius: var(--radius);
+      background: rgba(0,0,0,.3);
+    }
+
+    .broker-card h3 {
+      color: var(--gold-light);
+      margin-bottom: 15px;
+    }
+
+    .broker-card input,
+    .broker-card select,
+    .broker-card textarea,
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+      width: 100%;
+      padding: 13px;
+      margin-bottom: 12px;
+      background: #0b0b0b;
+      color: white;
+      border: 1px solid #333;
+      border-radius: 9px;
+      outline: none;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--gold);
+    }
+
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    /* IPS */
+    .ips {
+      background: linear-gradient(135deg, #1b1509, #090909);
+    }
+
+    .ips-box {
+      border: 1px solid var(--gold);
+      border-radius: 25px;
+      padding: 55px;
+      text-align: center;
+      box-shadow: 0 0 60px rgba(201,162,77,.08);
+    }
+
+    .ips-box .date {
+      color: var(--gold-light);
+      letter-spacing: 3px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .ips-box h2 {
+      font-size: clamp(34px, 6vw, 65px);
+    }
+
+    .ips-box p {
+      color: var(--muted);
+      margin: 10px auto 25px;
+      max-width: 700px;
+    }
+
+    /* CONTACT */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 50px;
+    }
+
+    .contact-info h2 {
+      font-size: 45px;
+      line-height: 1.05;
+      margin-bottom: 20px;
+    }
+
+    .contact-info p {
+      color: var(--muted);
+      margin-bottom: 30px;
+    }
+
+    .contact-item {
+      margin-bottom: 20px;
+    }
+
+    .contact-item span {
+      display: block;
+      color: var(--gold-light);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .contact-item strong {
+      display: block;
+      margin-top: 3px;
+    }
+
+    .contact-form {
+      background: #111;
+      padding: 35px;
+      border: 1px solid #282828;
+      border-radius: var(--radius);
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid #252525;
+      padding: 35px 0;
+      background: #050505;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    footer p {
+      color: #777;
+      font-size: 13px;
+    }
+
+    .footer-social {
+      color: var(--gold-light);
+    }
+
+    /* WHATSAPP */
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 58px;
+      height: 58px;
+      background: #25d366;
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 27px;
+      z-index: 999;
+      box-shadow: 0 8px 25px rgba(0,0,0,.4);
+      transition: .3s;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.08);
+    }
+
+    /* MODAL */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.85);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 2000;
+    }
+
+    .modal.active {
+      display: flex;
+    }
+
+    .modal-box {
+      width: min(700px, 100%);
+      max-height: 90vh;
+      overflow-y: auto;
+      background: #111;
+      border: 1px solid var(--gold);
+      border-radius: 20px;
+      padding: 35px;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      right: 20px;
+      top: 15px;
+      border: 0;
+      background: transparent;
+      color: #fff;
+      font-size: 30px;
+      cursor: pointer;
+    }
+
+    .modal-box h2 {
+      color: var(--gold-light);
+      margin-bottom: 5px;
+    }
+
+    .modal-location {
+      color: #999;
+      margin-bottom: 25px;
+    }
+
+    .modal-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .modal-detail {
+      padding: 15px;
+      background: #181818;
+      border-radius: 10px;
+    }
+
+    .modal-detail small {
+      display: block;
+      color: #777;
+    }
+
+    .modal-detail strong {
+      color: #eee;
+    }
+
+    /* TOAST */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 30px;
+      transform: translate(-50%, 100px);
+      background: var(--gold);
+      color: #000;
+      padding: 13px 22px;
+      border-radius: 30px;
+      font-weight: bold;
+      z-index: 3000;
+      opacity: 0;
+      transition: .4s;
+    }
+
+    .toast.show {
+      transform: translate(-50%, 0);
+      opacity: 1;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 850px) {
+      .nav-links {
+        position: absolute;
+        top: 78px;
+        left: 0;
+        right: 0;
+        background: #080808;
+        display: none;
+        flex-direction: column;
+        padding: 25px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-cta {
+        display: inline-block;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .stat {
+        border-bottom: 1px solid var(--border);
+      }
+
+      .about-grid,
+      .broker-box,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .section {
+        padding: 65px 0;
+      }
+
+      .hero h1 {
+        font-size: 48px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .stat h3 {
+        font-size: 27px;
+      }
+
+      .ips-box {
+        padding: 35px 20px;
+      }
+
+      .contact-form,
+      .broker-card {
+        padding: 22px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="container nav-inner">
+
+      <a href="#home" class="logo">
+        AL RASIKHOON
+        <small>REAL ESTATE DEVELOPMENT</small>
+      </a>
+
+      <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#brokers">Brokers</a></li>
+        <li><a href="#ips">IPS 2026</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a class="nav-cta" href="https://wa.me/971569222010" target="_blank">
+            WhatsApp
+          </a>
+        </li>
+      </ul>
+
+    </div>
+  </nav>
+
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+
+      <div class="eyebrow">Real Estate Development • UAE</div>
+
+      <h1>
+        Building <em>Value.</em><br>
+        Creating <em>Opportunities.</em><br>
+        Developing the <em>Future.</em>
+      </h1>
+
+      <p>
+        Discover premium real estate investment opportunities across the UAE
+        with AL RASIKHOON REAL ESTATE DEVELOPMENT.
+      </p>
+
+      <div class="buttons">
+        <a href="#projects" class="btn btn-primary">
+          Explore Projects
+        </a>
+
+        <a href="https://wa.me/971569222010?text=Hello%20AL%20RASIKHOON%2C%20I%20would%20like%20to%20know%20more%20about%20your%20projects."
+           target="_blank"
+           class="btn btn-outline">
+          WhatsApp Us
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container stats-grid">
+
+      <div class="stat">
+        <h3>UAE</h3>
+        <p>Development Market</p>
+      </div>
+
+      <div class="stat">
+        <h3>04+</h3>
+        <p>Featured Opportunities</p>
+      </div>
+
+      <div class="stat">
+        <h3>24/7</h3>
+        <p>Client Support</p>
+      </div>
+
+      <div class="stat">
+        <h3>100%</h3>
+        <p>Investment Focus</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+
+      <div class="about-text">
+        <div class="eyebrow">About AL RASIKHOON</div>
+
+        <h2>
+          Your Gateway to
+          <span class="gold">UAE Real Estate</span>
+          Opportunities.
+        </h2>
+
+        <p>
+          AL RASIKHOON REAL ESTATE DEVELOPMENT focuses on creating and
+          presenting high-value real estate opportunities for investors,
+          businesses, families and professional real estate brokers.
+        </p>
+
+        <p>
+          Our portfolio covers residential, commercial and industrial
+          opportunities across key locations in the UAE.
+        </p>
+
+        <a href="#contact" class="btn btn-outline">
+          Contact Our Team
+        </a>
+      </div>
+
+      <div class="about-card">
+        <h3>Why AL RASIKHOON?</h3>
+
+        <ul>
+          <li>Strategic UAE Locations</li>
+          <li>Freehold Investment Opportunities</li>
+          <li>Residential & Commercial Projects</li>
+          <li>Industrial Investment Opportunities</li>
+          <li>Professional Broker Relations</li>
+          <li>Dedicated Sales Support</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+
+    <div class="container">
+
+      <div class="section-title">
+        <span>Our Portfolio</span>
+        <h2>Featured Projects</h2>
+        <p>
+          Explore selected residential, commercial and industrial
+          investment opportunities.
+        </p>
+      </div>
 
-<div class="logo">
-AL <span>RASIKHOON</span> REAL ESTATE
-</div>
+      <div class="filters">
+        <button class="filter-btn active" onclick="filterProjects('all', this)">
+          All
+        </button>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#projects">Projects</a>
-<a href="#brokers">Brokers</a>
-<a href="#contact">Contact</a>
-</nav>
+        <button class="filter-btn" onclick="filterProjects('residential', this)">
+          Residential
+        </button>
 
-</header>
+        <button class="filter-btn" onclick="filterProjects('commercial', this)">
+          Commercial
+        </button>
 
+        <button class="filter-btn" onclick="filterProjects('industrial', this)">
+          Industrial
+        </button>
 
-<section class="hero" id="home">
+        <button class="filter-btn" onclick="filterProjects('investment', this)">
+          Investment
+        </button>
+      </div>
 
-<div class="hero-content">
 
-<small>REAL ESTATE DEVELOPMENT • UAE</small>
+      <div class="projects-grid">
+
+        <!-- QASIMIYA -->
+        <article class="project" data-category="residential investment">
+
+          <div class="project-image">
+            <span class="project-tag">Residential</span>
+          </div>
+
+          <div class="project-content">
 
-<h1>
-Your Future.<br>
-Your Investment.<br>
-Your Opportunity.
-</h1>
+            <div class="project-location">Sharjah, UAE</div>
 
-<p>
-Discover premium land and real estate investment opportunities across the UAE with AL RASIKHOON REAL ESTATE.
-</p>
+            <h3>AL QASIMIYA</h3>
 
-<div class="buttons">
+            <p>
+              Premium freehold residential and investment land opportunities
+              in a strategic Sharjah location.
+            </p>
 
-<a class="btn gold" href="#projects">
-Explore Projects
-</a>
+            <div class="project-details">
+              <div class="detail">
+                <span>Starting From</span>
+                <strong>AED 1.35M</strong>
+              </div>
 
-<a class="btn white"
-href="https://wa.me/971569222010?text=Hello%20Hussien%20Ali%2C%20I%20am%20interested%20in%20AL%20RASIKHOON%20projects."
-target="_blank">
-WhatsApp Hussien
-</a>
+              <div class="detail">
+                <span>Plot Size</span>
+                <strong>From 750 SQ.M</strong>
+              </div>
 
-</div>
+              <div class="detail">
+                <span>Ownership</span>
+                <strong>Freehold</strong>
+              </div>
 
-</div>
+              <div class="detail">
+                <span>Suitable For</span>
+                <strong>Investment</strong>
+              </div>
+            </div>
 
-</section>
+            <div class="price">
+              From AED 1,350,000
+            </div>
 
+            <div class="project-actions">
+              <button class="btn btn-outline"
+                onclick="openProject('qasimiya')">
+                View Details
+              </button>
 
-<section class="about" id="about">
+              <a class="btn btn-primary"
+                target="_blank"
+                href="https://wa.me/971569222010?text=Hello%20AL%20RASIKHOON%2C%20I%20am%20interested%20in%20AL%20QASIMIYA%20project.">
+                WhatsApp
+              </a>
+            </div>
 
-<div class="section-title">
+          </div>
+        </article>
 
-<span>ABOUT AL RASIKHOON</span>
 
-<h2>Building Opportunities Across the UAE</h2>
+        <!-- BELIDAH -->
+        <article class="project" data-category="commercial investment">
 
-</div>
+          <div class="project-image">
+            <span class="project-tag">Commercial</span>
+          </div>
 
-<p>
-AL RASIKHOON REAL ESTATE is focused on providing attractive real estate development and investment opportunities across Ajman, Sharjah, Dubai and Umm Al Quwain.
+          <div class="project-content">
 
-Our goal is to connect investors, clients and professional brokers with suitable properties and development opportunities while providing professional support throughout the sales process.
-</p>
+            <div class="project-location">Sharjah, UAE</div>
 
-</section>
+            <h3>AL BELIDAH</h3>
 
+            <p>
+              Large commercial land opportunity suitable for commercial
+              development with G+1 building permit.
+            </p>
 
-<section class="projects" id="projects">
+            <div class="project-details">
 
-<div class="section-title">
+              <div class="detail">
+                <span>Land Area</span>
+                <strong>35,381.73 SQ.FT</strong>
+              </div>
 
-<span>FEATURED PROJECTS</span>
+              <div class="detail">
+                <span>Building</span>
+                <strong>G+1</strong>
+              </div>
 
-<h2>Investment Opportunities</h2>
+              <div class="detail">
+                <span>Reference</span>
+                <strong>Plot 7937</strong>
+              </div>
 
-</div>
+              <div class="detail">
+                <span>Price</span>
+                <strong>AED 14M</strong>
+              </div>
 
-<div class="project-grid">
+            </div>
 
+            <div class="price">
+              AED 14,000,000
+            </div>
 
-<div class="card">
+            <div class="project-actions">
 
-<div class="location">SHARJAH</div>
+              <button class="btn btn-outline"
+                onclick="openProject('belidah')">
+                View Details
+              </button>
 
-<h3>Al Qasimiya</h3>
+              <a class="btn btn-primary"
+                target="_blank"
+                href="https://wa.me/971569222010?text=Hello%20AL%20RASIKHOON%2C%20I%20am%20interested%20in%20AL%20BELIDAH%20commercial%20land.">
+                WhatsApp
+              </a>
 
-<p>
-Freehold land opportunities for all nationalities.
-Plot sizes from 750 SQ.M.
-Starting prices from AED 1.35M.
-</p>
+            </div>
 
-<a href="#contact">
-Request Details →
-</a>
+          </div>
+        </article>
 
-</div>
 
+        <!-- SAJAA -->
+        <article class="project" data-category="industrial investment">
 
-<div class="card">
+          <div class="project-image">
+            <span class="project-tag">Industrial</span>
+          </div>
 
-<div class="location">SHARJAH</div>
+          <div class="project-content">
 
-<h3>Al Belidah</h3>
+            <div class="project-location">Al Sajaa, Sharjah</div>
 
-<p>
-Commercial Land – Plot 7937.
-35,381.73 SQ.FT.
-3,287.07 SQ.M.
-Building Permit: G+1.
-</p>
+            <h3>AL SAJAA LINE</h3>
 
-<a href="#contact">
-Request Details →
-</a>
+            <p>
+              Industrial land opportunity located in Emirates Industrial City,
+              Al Sajaa, Sharjah.
+            </p>
 
-</div>
+            <div class="project-details">
 
+              <div class="detail">
+                <span>Total Price</span>
+                <strong>AED 4.55M</strong>
+              </div>
 
-<div class="card">
+              <div class="detail">
+                <span>Down Payment</span>
+                <strong>25%</strong>
+              </div>
 
-<div class="location">SHARJAH</div>
+              <div class="detail">
+                <span>Plan</span>
+                <strong>12 Months</strong>
+              </div>
 
-<h3>Al Sajaa Line</h3>
+              <div class="detail">
+                <span>Monthly</span>
+                <strong>AED 284,375</strong>
+              </div>
 
-<p>
-Industrial land opportunity with flexible payment options.
-Contact our team for current availability and payment plans.
-</p>
+            </div>
 
-<a href="#contact">
-Request Details →
-</a>
+            <div class="price">
+              AED 4,550,000
+            </div>
 
-</div>
+            <div class="project-actions">
 
+              <button class="btn btn-outline"
+                onclick="openProject('sajaa')">
+                View Details
+              </button>
 
-<div class="card">
+              <a class="btn btn-primary"
+                target="_blank"
+                href="https://wa.me/971569222010?text=Hello%20AL%20RASIKHOON%2C%20I%20am%20interested%20in%20AL%20SAJAA%20LINE.">
+                WhatsApp
+              </a>
 
-<div class="location">AJMAN</div>
+            </div>
 
-<h3>Al Alia Tower Plot</h3>
+          </div>
+        </article>
 
-<p>
-Residential & Commercial Plot.
-G+50.
-Freehold for all nationals.
-Price: AED 27.5M.
-</p>
 
-<a href="#contact">
-Request Details →
-</a>
+        <!-- AL ALIA -->
+        <article class="project" data-category="commercial residential investment">
 
-</div>
+          <div class="project-image">
+            <span class="project-tag">Premium Plot</span>
+          </div>
 
+          <div class="project-content">
 
-</div>
+            <div class="project-location">Al Alia, Ajman</div>
 
-</section>
+            <h3>AL ALIA TOWER PLOT</h3>
 
+            <p>
+              Premium residential and commercial plot with G+50 development
+              potential and freehold ownership.
+            </p>
 
-<section class="brokers" id="brokers">
+            <div class="project-details">
 
-<div class="section-title">
+              <div class="detail">
+                <span>Price</span>
+                <strong>AED 27.5M</strong>
+              </div>
 
-<span>FOR BROKERS</span>
+              <div class="detail">
+                <span>Permit</span>
+                <strong>G+50</strong>
+              </div>
 
-<h2>Partner With Us</h2>
+              <div class="detail">
+                <span>Use</span>
+                <strong>Residential & Commercial</strong>
+              </div>
 
-</div>
+              <div class="detail">
+                <span>Payment</span>
+                <strong>Cash</strong>
+              </div>
 
-<div class="broker-grid">
+            </div>
 
-<div class="broker-box">
+            <div class="price">
+              AED 27,500,000
+            </div>
 
-<h3>Broker Registration</h3>
+            <div class="project-actions">
 
-<p>
-Register your broker details and start working with AL RASIKHOON projects.
-</p>
+              <button class="btn btn-outline"
+                onclick="openProject('alia')">
+                View Details
+              </button>
 
-</div>
+              <a class="btn btn-primary"
+                target="_blank"
+                href="https://wa.me/971569222010?text=Hello%20AL%20RASIKHOON%2C%20I%20am%20interested%20in%20AL%20ALIA%20TOWER%20PLOT.">
+                WhatsApp
+              </a>
 
-<div class="broker-box">
+            </div>
 
-<h3>Project Information</h3>
+          </div>
+        </article>
 
-<p>
-Receive updated project information, prices, availability and payment plans.
-</p>
+      </div>
+    </div>
+  </section>
 
-</div>
 
-<div class="broker-box">
+  <!-- WHY US -->
+  <section class="section why">
 
-<h3>Client Support</h3>
+    <div class="container">
 
-<p>
-Coordinate client visits, meetings and sales opportunities with our team.
-</p>
+      <div class="section-title">
+        <span>Our Advantage</span>
+        <h2>Why Invest With Us?</h2>
+      </div>
 
-</div>
+      <div class="why-grid">
 
-</div>
+        <div class="why-card">
+          <div class="why-icon">◆</div>
+          <h3>Strategic Locations</h3>
+          <p>
+            Carefully selected opportunities in growing UAE markets.
+          </p>
+        </div>
 
-<div class="broker-link-section">
+        <div class="why-card">
+          <div class="why-icon">◇</div>
+          <h3>Investment Focus</h3>
+          <p>
+            Opportunities designed around long-term value and development potential.
+          </p>
+        </div>
 
-<h3>📤 Generate Your Broker Referral Link</h3>
+        <div class="why-card">
+          <div class="why-icon">✦</div>
+          <h3>Professional Support</h3>
+          <p>
+            Our team supports investors and brokers throughout the sales process.
+          </p>
+        </div>
 
-<p style="color:#666; margin-bottom:15px;">
-Create a unique link to share with your clients. Track which broker brought clients!
-</p>
+      </div>
 
-<div class="broker-link-input">
+    </div>
+  </section>
 
-<input type="text" id="brokerName" placeholder="Enter your broker name or ID">
 
-<button onclick="generateBrokerLink()">
-Generate Link
-</button>
+  <!-- BROKERS -->
+  <section class="section broker-section" id="brokers">
 
-</div>
+    <div class="container broker-box">
 
-<div class="broker-url-display" id="brokerUrlDisplay">
+      <div>
 
-<strong>Your Broker Link:</strong><br>
-<span id="brokerUrl"></span>
+        <div class="eyebrow">For Real Estate Brokers</div>
 
-<button onclick="copyBrokerLink()" style="margin-top:10px; padding:8px 15px; background:#25D366; color:white; border-radius:5px;">
-📋 Copy Link
-</button>
+        <h2>
+          Partner With
+          <span class="gold">AL RASIKHOON.</span>
+        </h2>
 
-</div>
+        <p>
+          Join our broker network and access selected real estate
+          opportunities across the UAE.
+        </p>
 
-</div>
+        <div class="buttons">
 
-</section>
+          <a href="https://wa.me/971569222010?text=Hello%20AL%20RASIKHOON%2C%20I%20would%20like%20to%20register%20as%20a%20broker."
+             target="_blank"
+             class="btn btn-primary">
+            Broker Registration
+          </a>
 
+          <a href="#contact" class="btn btn-outline">
+            Contact Broker Relations
+          </a>
 
-<section class="contact" id="contact">
+        </div>
 
-<div class="section-title">
+      </div>
 
-<span>CONTACT US</span>
 
-<h2>Let's Discuss Your Opportunity</h2>
+      <div class="broker-card">
 
-</div>
+        <h3>Broker Registration</h3>
 
-<div class="contact-grid">
+        <form onsubmit="submitBroker(event)">
 
+          <input
+            type="text"
+            id="brokerName"
+            placeholder="Full Name"
+            required
+          />
 
-<div class="contact-info">
+          <input
+            type="tel"
+            id="brokerPhone"
+            placeholder="Mobile / WhatsApp"
+            required
+          />
 
-<h3>Hussien Ali</h3>
+          <input
+            type="text"
+            id="brokerCompany"
+            placeholder="Real Estate Company"
+          />
 
-<p>
-Sales Relations Executive
-</p>
+          <select id="brokerCity">
+            <option value="">Preferred Branch</option>
+            <option>Ajman</option>
+            <option>Sharjah</option>
+            <option>Dubai</option>
+          </select>
 
-<p>
-📞
-<a href="tel:+971569222010">
-+971 56 922 2010
-</a>
-</p>
+          <button class="btn btn-primary" type="submit">
+            Register via WhatsApp
+          </button>
 
-<p>
-💬
-<a href="https://wa.me/971569222010" target="_blank">
-WhatsApp
-</a>
-</p>
+        </form>
 
-<p>
-📍 UAE – Ajman | Sharjah | Dubai
-</p>
+      </div>
 
-<br>
+    </div>
+  </section>
 
-<a class="btn gold"
-href="https://wa.me/971569222010"
-target="_blank">
-Chat on WhatsApp
-</a>
 
-</div>
+  <!-- IPS -->
+  <section class="section ips" id="ips">
 
+    <div class="container">
 
-<form onsubmit="sendWhatsApp(event)">
+      <div class="ips-box">
 
-<input id="name"
-type="text"
-placeholder="Full Name"
-required>
+        <div class="eyebrow">Meet AL RASIKHOON</div>
 
-<input id="phone"
-type="text"
-placeholder="Phone / WhatsApp"
-required>
+        <h2>IPS DUBAI 2026</h2>
 
-<select id="interest">
+        <div class="date">
+          7 — 9 SEPTEMBER 2026
+        </div>
 
-<option>Interested in a Project</option>
+        <p>
+          Visit AL RASIKHOON REAL ESTATE DEVELOPMENT at the International
+          Property Show in Dubai and discover our latest investment opportunities.
+        </p>
 
-<option>Broker Registration</option>
+        <p>
+          <strong class="gold">
+            Dubai World Trade Centre • Stand A-02 • Hall 8
+          </strong>
+          <br>
+          10:00 AM — 6:00 PM
+        </p>
 
-<option>Residential Land</option>
+        <a
+          href="https://wa.me/971569222010?text=Hello%20AL%20RASIKHOON%2C%20I%20would%20like%20to%20arrange%20a%20meeting%20during%20IPS%20Dubai%202026."
+          target="_blank"
+          class="btn btn-primary">
+          Arrange a Meeting
+        </a>
 
-<option>Commercial Land</option>
+      </div>
 
-<option>Industrial Land</option>
+    </div>
+  </section>
 
-<option>Investment Opportunity</option>
 
-</select>
+  <!-- CONTACT -->
+  <section class="section" id="contact">
 
-<textarea id="message"
-placeholder="Tell us what you are looking for..."></textarea>
+    <div class="container contact-grid">
 
-<button class="btn gold" type="submit">
-Send Request via WhatsApp
-</button>
+      <div class="contact-info">
 
-</form>
+        <div class="eyebrow">Get In Touch</div>
 
-</div>
+        <h2>
+          Let's Build Your
+          <span class="gold">Next Opportunity.</span>
+        </h2>
 
-</section>
+        <p>
+          Tell us what you are looking for and our team will contact you
+          with the most suitable opportunity.
+        </p>
 
+        <div class="contact-item">
+          <span>WhatsApp</span>
+          <strong>+971 56 922 2010</strong>
+        </div>
 
-<footer>
+        <div class="contact-item">
+          <span>Branches</span>
+          <strong>Ajman • Sharjah • Dubai</strong>
+        </div>
 
-<p>
-<strong>AL RASIKHOON REAL ESTATE</strong>
-</p>
+        <div class="contact-item">
+          <span>Company</span>
+          <strong>AL RASIKHOON REAL ESTATE DEVELOPMENT</strong>
+        </div>
 
-<p>
-Hussien Ali | +971 56 922 2010
-</p>
+      </div>
 
-<p>
-© 2026 AL RASIKHOON REAL ESTATE. All Rights Reserved.
-</p>
 
-</footer>
+      <div class="contact-form">
 
+        <form onsubmit="submitLead(event)">
 
-<a class="whatsapp"
-href="https://wa.me/971569222010"
-target="_blank">
-💬 WhatsApp Hussien
-</a>
+          <input
+            type="text"
+            id="leadName"
+            placeholder="Full Name"
+            required
+          />
 
+          <input
+            type="tel"
+            id="leadPhone"
+            placeholder="Mobile / WhatsApp"
+            required
+          />
 
-<script>
+          <input
+            type="email"
+            id="leadEmail"
+            placeholder="Email Address"
+          />
 
-// Broker Link Generator
-function generateBrokerLink(){
-    const brokerName = document.getElementById("brokerName").value;
-    
-    if(!brokerName.trim()){
-        alert("Please enter your broker name or ID");
-        return;
+          <select id="leadProject">
+            <option value="">Interested Project</option>
+            <option>AL QASIMIYA</option>
+            <option>AL BELIDAH</option>
+            <option>AL SAJAA LINE</option>
+            <option>AL ALIA TOWER PLOT</option>
+            <option>Other / Not Sure</option>
+          </select>
+
+          <select id="leadType">
+            <option value="">Investment Type</option>
+            <option>Residential</option>
+            <option>Commercial</option>
+            <option>Industrial</option>
+            <option>Land Investment</option>
+            <option>Other</option>
+          </select>
+
+          <select id="leadBudget">
+            <option value="">Budget</option>
+            <option>Below AED 1M</option>
+            <option>AED 1M – 5M</option>
+            <option>AED 5M – 10M</option>
+            <option>AED 10M+</option>
+            <option>Custom Budget</option>
+          </select>
+
+          <textarea
+            id="leadMessage"
+            placeholder="Tell us what you are looking for..."
+          ></textarea>
+
+          <button class="btn btn-primary" type="submit">
+            Send Inquiry
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="container footer-inner">
+
+      <div>
+        <strong>AL RASIKHOON REAL ESTATE DEVELOPMENT</strong>
+        <p>
+          Building Value. Creating Opportunities. Developing the Future.
+        </p>
+      </div>
+
+      <div class="footer-social">
+        WhatsApp: +971 56 922 2010
+      </div>
+
+      <p>
+        © <span id="year"></span> AL RASIKHOON. All Rights Reserved.
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- FLOATING WHATSAPP -->
+  <a
+    href="https://wa.me/971569222010?text=Hello%20AL%20RASIKHOON%2C%20I%20would%20like%20to%20know%20more%20about%20your%20real%20estate%20projects."
+    class="whatsapp-float"
+    target="_blank"
+    aria-label="WhatsApp">
+    ☎
+  </a>
+
+
+  <!-- PROJECT MODAL -->
+  <div class="modal" id="projectModal" onclick="closeOutside(event)">
+
+    <div class="modal-box">
+
+      <button class="modal-close" onclick="closeModal()">
+        ×
+      </button>
+
+      <h2 id="modalTitle"></h2>
+
+      <div class="modal-location" id="modalLocation"></div>
+
+      <p id="modalDescription"></p>
+
+      <div class="modal-grid" id="modalGrid"></div>
+
+      <div class="buttons">
+
+        <a
+          id="modalWhatsApp"
+          target="_blank"
+          class="btn btn-primary">
+          WhatsApp Inquiry
+        </a>
+
+        <button class="btn btn-outline" onclick="closeModal()">
+          Close
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">
+    Opening WhatsApp...
+  </div>
+
+
+  <script>
+
+    const WHATSAPP = "971569222010";
+
+    const projects = {
+
+      qasimiya: {
+        title: "AL QASIMIYA",
+        location: "Sharjah, UAE",
+        description:
+          "Premium freehold residential and investment land opportunities in Al Qasimiya, Sharjah.",
+        details: [
+          ["Starting Price", "AED 1,350,000"],
+          ["Plot Size", "From 750 SQ.M"],
+          ["Ownership", "Freehold for All Nationalities"],
+          ["Type", "Residential / Investment"]
+        ]
+      },
+
+      belidah: {
+        title: "AL BELIDAH",
+        location: "Sharjah, UAE",
+        description:
+          "Commercial land opportunity with a G+1 building permit and a large development area.",
+        details: [
+          ["Plot / Reference", "7937"],
+          ["Land Area", "35,381.73 SQ.FT"],
+          ["Land Area", "3,287.07 SQ.M"],
+          ["Building Permit", "G+1"],
+          ["Price", "AED 14,000,000"],
+          ["Approx. Price", "AED 395.68 / SQ.FT"]
+        ]
+      },
+
+      sajaa: {
+        title: "AL SAJAA LINE",
+        location: "Emirates Industrial City, Al Sajaa, Sharjah",
+        description:
+          "Industrial land opportunity with a structured 12-month payment plan.",
+        details: [
+          ["Total Price", "AED 4,550,000"],
+          ["Down Payment", "25% — AED 1,137,500"],
+          ["Payment Period", "12 Months"],
+          ["Monthly Installment", "AED 284,375"],
+          ["Type", "Industrial Land"]
+        ]
+      },
+
+      alia: {
+        title: "AL ALIA TOWER PLOT",
+        location: "Al Alia, Ajman, UAE",
+        description:
+          "Premium residential and commercial development plot with G+50 development potential.",
+        details: [
+          ["Price", "AED 27,500,000"],
+          ["Use", "Residential & Commercial"],
+          ["Permit", "G+50"],
+          ["Ownership", "Freehold for All Nationals"],
+          ["Payment", "Cash Only"]
+        ]
+      }
+
+    };
+
+
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("open");
     }
-    
-    const currentUrl = window.location.origin + window.location.pathname;
-    const brokerLink = currentUrl + "?ref=" + encodeURIComponent(brokerName) + "#projects";
-    
-    document.getElementById("brokerUrl").innerText = brokerLink;
-    document.getElementById("brokerUrlDisplay").classList.add("show");
-}
 
-// Copy Broker Link
-function copyBrokerLink(){
-    const brokerUrl = document.getElementById("brokerUrl").innerText;
-    
-    navigator.clipboard.writeText(brokerUrl).then(() => {
-        alert("Link copied to clipboard! ✅");
-    }).catch(() => {
-        // Fallback for older browsers
-        const textarea = document.createElement("textarea");
-        textarea.value = brokerUrl;
-        document.body.appendChild(textarea);
-        textarea.select();
-        document.execCommand("copy");
-        document.body.removeChild(textarea);
-        alert("Link copied to clipboard! ✅");
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("open");
+      });
     });
-}
 
-// Track broker reference
-function trackBrokerRef(){
-    const params = new URLSearchParams(window.location.search);
-    const brokerRef = params.get("ref");
-    
-    if(brokerRef){
-        localStorage.setItem("brokerRef", brokerRef);
-        console.log("Broker reference tracked: " + brokerRef);
+
+    function filterProjects(category, button) {
+
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.classList.remove("active");
+      });
+
+      button.classList.add("active");
+
+      document.querySelectorAll(".project").forEach(project => {
+
+        const categories =
+          project.dataset.category.split(" ");
+
+        if (
+          category === "all" ||
+          categories.includes(category)
+        ) {
+          project.style.display = "block";
+        } else {
+          project.style.display = "none";
+        }
+
+      });
     }
-}
 
-// Add broker reference to WhatsApp message
-function sendWhatsApp(event){
-    event.preventDefault();
-    
-    let name = document.getElementById("name").value;
-    let phone = document.getElementById("phone").value;
-    let interest = document.getElementById("interest").value;
-    let message = document.getElementById("message").value;
-    let brokerRef = localStorage.getItem("brokerRef") || "Direct Visit";
-    
-    let text =
-    "Hello Hussien Ali,%0A%0A" +
-    "Name: " + encodeURIComponent(name) +
-    "%0APhone: " + encodeURIComponent(phone) +
-    "%0AInterest: " + encodeURIComponent(interest) +
-    "%0ARequirement: " + encodeURIComponent(message) +
-    "%0ABroker Reference: " + encodeURIComponent(brokerRef);
-    
-    window.open(
-        "https://wa.me/971569222010?text=" + text,
+
+    function openProject(id) {
+
+      const project = projects[id];
+
+      if (!project) return;
+
+      document.getElementById("modalTitle").textContent =
+        project.title;
+
+      document.getElementById("modalLocation").textContent =
+        project.location;
+
+      document.getElementById("modalDescription").textContent =
+        project.description;
+
+      const grid =
+        document.getElementById("modalGrid");
+
+      grid.innerHTML = "";
+
+      project.details.forEach(detail => {
+
+        const item =
+          document.createElement("div");
+
+        item.className = "modal-detail";
+
+        item.innerHTML = `
+          <small>${detail[0]}</small>
+          <strong>${detail[1]}</strong>
+        `;
+
+        grid.appendChild(item);
+
+      });
+
+      const message =
+        `Hello AL RASIKHOON, I am interested in ${project.title}. Please send me the full details, price and payment plan.`;
+
+      document.getElementById("modalWhatsApp").href =
+        `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`;
+
+      document.getElementById("projectModal")
+        .classList.add("active");
+
+      document.body.style.overflow = "hidden";
+    }
+
+
+    function closeModal() {
+
+      document.getElementById("projectModal")
+        .classList.remove("active");
+
+      document.body.style.overflow = "";
+    }
+
+
+    function closeOutside(event) {
+
+      if (event.target.id === "projectModal") {
+        closeModal();
+      }
+
+    }
+
+
+    document.addEventListener("keydown", function(event) {
+
+      if (event.key === "Escape") {
+        closeModal();
+      }
+
+    });
+
+
+    function submitLead(event) {
+
+      event.preventDefault();
+
+      const name =
+        document.getElementById("leadName").value;
+
+      const phone =
+        document.getElementById("leadPhone").value;
+
+      const email =
+        document.getElementById("leadEmail").value;
+
+      const project =
+        document.getElementById("leadProject").value;
+
+      const type =
+        document.getElementById("leadType").value;
+
+      const budget =
+        document.getElementById("leadBudget").value;
+
+      const message =
+        document.getElementById("leadMessage").value;
+
+      const text =
+`NEW WEBSITE LEAD
+
+Name: ${name}
+Phone: ${phone}
+Email: ${email}
+
+Interested Project: ${project || "Not specified"}
+Investment Type: ${type || "Not specified"}
+Budget: ${budget || "Not specified"}
+
+Message:
+${message || "No additional message."}`;
+
+      showToast();
+
+      window.open(
+        `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`,
         "_blank"
-    );
-}
+      );
 
-// Initialize on page load
-trackBrokerRef();
+    }
 
-</script>
+
+    function submitBroker(event) {
+
+      event.preventDefault();
+
+      const name =
+        document.getElementById("brokerName").value;
+
+      const phone =
+        document.getElementById("brokerPhone").value;
+
+      const company =
+        document.getElementById("brokerCompany").value;
+
+      const city =
+        document.getElementById("brokerCity").value;
+
+      const text =
+`NEW BROKER REGISTRATION
+
+Name: ${name}
+Mobile: ${phone}
+Company: ${company || "Not specified"}
+Preferred Branch: ${city || "Not specified"}
+
+I would like to register as an AL RASIKHOON broker.`;
+
+      showToast();
+
+      window.open(
+        `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`,
+        "_blank"
+      );
+
+    }
+
+
+    function showToast() {
+
+      const toast =
+        document.getElementById("toast");
+
+      toast.classList.add("show");
+
+      setTimeout(() => {
+        toast.classList.remove("show");
+      }, 2500);
+
+    }
+
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+  </script>
 
 </body>
 </html>
